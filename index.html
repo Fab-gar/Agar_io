@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agar.io Clone</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Pantalla de inicio -->
+    <div id="start-screen">
+        <div class="start-menu">
+            <h1>Mi Agar.io</h1>
+            <p>Introduce tu nombre y elige un aspecto para empezar a jugar.</p>
+            <input type="text" id="playerNameInput" placeholder="Tu Nombre" maxlength="15">
+            
+            <h2>Elige tu Skin</h2>
+            <div class="skin-selector">
+                <div class="skin-option" data-skin="none">
+                    <div class="skin-preview" style="background-color: #ccc;"></div>
+                    <span>Sin Skin</span>
+                </div>
+                <div class="skin-option" data-skin="/skins/earth.png">
+                    <img src="/skins/earth.png" alt="Skin Tierra" class="skin-preview">
+                    <span>Tierra</span>
+                </div>
+                <!-- Añade más skins aquí si quieres -->
+            </div>
+
+            <button id="playButton">Jugar</button>
+        </div>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/client.js"></script>
+</body>
+</html>
